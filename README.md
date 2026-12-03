@@ -14,7 +14,12 @@ ISTQB-Certified QA Engineer with 5+ years in Functional, Automation & API Testin
 - 🧠 AI Tools: ChatGPT, GitHub Copilot
 
 📚 **Certifications**:
-- ISTQB Certified Tester
+
+•Claude 101 – Course Completion Badge | Claude Academy | November 2026
+•AI Fluency: Framework & Foundations | Anthropic | Certificate of Completion
+•Introduction to Agent Skills  | Anthropic | Certificate of Completion
+•ISTQB Certified – Foundation Level
+•Datadog Monitoring, Hackathon & Pair Programming | NowJobs, Belgium | 2023
 ---
 🎯 **I’m Currently**:
 - 📖 Learning: Playwright, Advanced Test Design Patterns
